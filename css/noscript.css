@@ -1,0 +1,7 @@
+@media (max-width: 900px) {
+  .menu-toggle { display: none; }
+  .site-header { height: auto; }
+  .header-inner { flex-wrap: wrap; padding-block: 12px; }
+  .main-nav { display: flex; flex-wrap: wrap; flex-direction: row; position: static; gap: 10px 22px; padding: 0; box-shadow: none; background: transparent; }
+  .main-nav .header-cta { margin-top: 0; }
+}
